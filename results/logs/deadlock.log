@@ -1,0 +1,24 @@
+=== Simulador con orden de adquisicion INVERTIDO ===
+Hilos pares  : lock(caseta) -> lock(mapa)
+Hilos impares: lock(mapa)   -> lock(caseta)
+Numero de autos: 6
+
+[Auto 0] intenta lock CASETA
+[Auto 0] tomo CASETA, espera 200 ms antes de MAPA
+[Auto 1] intenta lock MAPA (orden invertido)
+[Auto 1] tomo MAPA, espera 200 ms antes de CASETA
+[Auto 2] intenta lock CASETA
+[Auto 5] intenta lock MAPA (orden invertido)
+[Auto 4] intenta lock CASETA
+[Auto 3] intenta lock MAPA (orden invertido)
+[Auto 0] intenta lock MAPA
+[Auto 1] intenta lock CASETA
+>>> [watchdog] 0/6 autos terminaron
+>>> [watchdog] 0/6 autos terminaron
+>>> [watchdog] 0/6 autos terminaron
+>>> [watchdog] 0/6 autos terminaron
+
+>>> DEADLOCK DETECTADO: ningun hilo avanzo en 3 segundos.
+>>> Estado final: 0/6 autos completaron.
+>>> Esto demuestra por que la version correcta usa
+    siempre el mismo orden: caseta -> mapa.

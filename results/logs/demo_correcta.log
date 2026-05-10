@@ -1,0 +1,208 @@
+=== Simulador de estacionamiento (VERSION CORRECTA) ===
+Capacidades: generales=20, preferenciales=5, motos=10
+Numero de autos: 50  |  semilla: 42
+
+[Auto   0 MOTO   ] llega y solicita cajon
+[Auto   0 MOTO   ] cruza caseta de ENTRADA
+[Auto   0 MOTO   ] ESTACIONADO en cajon 25 (estancia 440 ms)
+[Auto   1 GENERAL] llega y solicita cajon
+[Auto   1 GENERAL] cruza caseta de ENTRADA
+[Auto   1 GENERAL] ESTACIONADO en cajon  0 (estancia 312 ms)
+[Auto   2 GENERAL] llega y solicita cajon
+[Auto   2 GENERAL] cruza caseta de ENTRADA
+[Auto   2 GENERAL] ESTACIONADO en cajon  1 (estancia 240 ms)
+[Auto   3 GENERAL] llega y solicita cajon
+[Auto   3 GENERAL] cruza caseta de ENTRADA
+[Auto   3 GENERAL] ESTACIONADO en cajon  2 (estancia 374 ms)
+[Auto   4 GENERAL] llega y solicita cajon
+[Auto   4 GENERAL] cruza caseta de ENTRADA
+[Auto   4 GENERAL] ESTACIONADO en cajon  3 (estancia 204 ms)
+[Auto   5 MOTO   ] llega y solicita cajon
+[Auto   5 MOTO   ] cruza caseta de ENTRADA
+[Auto   5 MOTO   ] ESTACIONADO en cajon 26 (estancia 392 ms)
+[Auto   6 PREFER ] llega y solicita cajon
+[Auto   6 PREFER ] cruza caseta de ENTRADA
+[Auto   6 PREFER ] ESTACIONADO en cajon 20 (estancia 159 ms)
+[Auto   7 GENERAL] llega y solicita cajon
+[Auto   7 GENERAL] cruza caseta de ENTRADA
+[Auto   8 GENERAL] llega y solicita cajon
+[Auto   7 GENERAL] ESTACIONADO en cajon  4 (estancia 309 ms)
+[Auto   8 GENERAL] cruza caseta de ENTRADA
+[Auto   8 GENERAL] ESTACIONADO en cajon  5 (estancia 479 ms)
+[Auto   9 GENERAL] llega y solicita cajon
+[Auto   9 GENERAL] cruza caseta de ENTRADA
+[Auto   9 GENERAL] ESTACIONADO en cajon  6 (estancia 241 ms)
+[Auto  10 GENERAL] llega y solicita cajon
+[Auto  10 GENERAL] cruza caseta de ENTRADA
+[Auto  10 GENERAL] ESTACIONADO en cajon  7 (estancia 407 ms)
+[Auto  11 GENERAL] llega y solicita cajon
+[Auto  11 GENERAL] cruza caseta de ENTRADA
+[Auto  11 GENERAL] ESTACIONADO en cajon  8 (estancia 400 ms)
+[Auto  12 GENERAL] llega y solicita cajon
+[Auto  12 GENERAL] cruza caseta de ENTRADA
+[Auto  12 GENERAL] ESTACIONADO en cajon  9 (estancia 221 ms)
+[Auto  13 MOTO   ] llega y solicita cajon
+[Auto  13 MOTO   ] cruza caseta de ENTRADA
+[Auto  13 MOTO   ] ESTACIONADO en cajon 27 (estancia 365 ms)
+[Auto  14 GENERAL] llega y solicita cajon
+[Auto  14 GENERAL] cruza caseta de ENTRADA
+[Auto  14 GENERAL] ESTACIONADO en cajon 10 (estancia 434 ms)
+[Auto   6 PREFER ] cruza caseta de SALIDA (libera cajon 20)
+[Auto  15 GENERAL] llega y solicita cajon
+[Auto  15 GENERAL] cruza caseta de ENTRADA
+[Auto  15 GENERAL] ESTACIONADO en cajon 11 (estancia 197 ms)
+[Auto  16 GENERAL] llega y solicita cajon
+[Auto  16 GENERAL] cruza caseta de ENTRADA
+[Auto   2 GENERAL] cruza caseta de SALIDA (libera cajon  1)
+[Auto  16 GENERAL] ESTACIONADO en cajon  1 (estancia 447 ms)
+[Auto   4 GENERAL] cruza caseta de SALIDA (libera cajon  3)
+[Auto  17 GENERAL] llega y solicita cajon
+[Auto  17 GENERAL] cruza caseta de ENTRADA
+[Auto  17 GENERAL] ESTACIONADO en cajon  3 (estancia 400 ms)
+[Auto  18 GENERAL] llega y solicita cajon
+[Auto  18 GENERAL] cruza caseta de ENTRADA
+[Auto  18 GENERAL] ESTACIONADO en cajon 12 (estancia 479 ms)
+[Auto  19 GENERAL] llega y solicita cajon
+[Auto  19 GENERAL] cruza caseta de ENTRADA
+[Auto  19 GENERAL] ESTACIONADO en cajon  0 (estancia 183 ms)
+[Auto   1 GENERAL] cruza caseta de SALIDA (libera cajon  0)
+[Auto  20 GENERAL] llega y solicita cajon
+[Auto  20 GENERAL] cruza caseta de ENTRADA
+[Auto  20 GENERAL] ESTACIONADO en cajon 13 (estancia 169 ms)
+[Auto  21 MOTO   ] llega y solicita cajon
+[Auto  21 MOTO   ] cruza caseta de ENTRADA
+[Auto  21 MOTO   ] ESTACIONADO en cajon 28 (estancia 235 ms)
+[Auto  22 GENERAL] llega y solicita cajon
+[Auto  22 GENERAL] cruza caseta de ENTRADA
+[Auto  22 GENERAL] ESTACIONADO en cajon  6 (estancia 260 ms)
+[Auto   9 GENERAL] cruza caseta de SALIDA (libera cajon  6)
+[Auto  23 GENERAL] llega y solicita cajon
+[Auto  23 GENERAL] cruza caseta de ENTRADA
+[Auto  24 GENERAL] llega y solicita cajon
+[Auto  23 GENERAL] ESTACIONADO en cajon 14 (estancia 420 ms)
+[Auto  24 GENERAL] cruza caseta de ENTRADA
+[Auto  24 GENERAL] ESTACIONADO en cajon 15 (estancia 427 ms)
+[Auto  25 MOTO   ] llega y solicita cajon
+[Auto  25 MOTO   ] cruza caseta de ENTRADA
+[Auto  25 MOTO   ] ESTACIONADO en cajon 29 (estancia 178 ms)
+[Auto   3 GENERAL] cruza caseta de SALIDA (libera cajon  2)
+[Auto  12 GENERAL] cruza caseta de SALIDA (libera cajon  9)
+[Auto  26 MOTO   ] llega y solicita cajon
+[Auto  26 MOTO   ] cruza caseta de ENTRADA
+[Auto  26 MOTO   ] ESTACIONADO en cajon 30 (estancia 130 ms)
+[Auto   7 GENERAL] cruza caseta de SALIDA (libera cajon  4)
+[Auto   0 MOTO   ] cruza caseta de SALIDA (libera cajon 25)
+[Auto  27 GENERAL] llega y solicita cajon
+[Auto  27 GENERAL] cruza caseta de ENTRADA
+[Auto  27 GENERAL] ESTACIONADO en cajon  2 (estancia 301 ms)
+[Auto  15 GENERAL] cruza caseta de SALIDA (libera cajon 11)
+[Auto  28 GENERAL] llega y solicita cajon
+[Auto   5 MOTO   ] cruza caseta de SALIDA (libera cajon 26)
+[Auto  28 GENERAL] cruza caseta de ENTRADA
+[Auto  28 GENERAL] ESTACIONADO en cajon  4 (estancia 305 ms)
+[Auto  29 GENERAL] llega y solicita cajon
+[Auto  29 GENERAL] cruza caseta de ENTRADA
+[Auto  29 GENERAL] ESTACIONADO en cajon  9 (estancia 182 ms)
+[Auto  20 GENERAL] cruza caseta de SALIDA (libera cajon 13)
+[Auto  30 GENERAL] llega y solicita cajon
+[Auto  30 GENERAL] cruza caseta de ENTRADA
+[Auto  30 GENERAL] ESTACIONADO en cajon  0 (estancia 284 ms)
+[Auto  19 GENERAL] cruza caseta de SALIDA (libera cajon  0)
+[Auto  31 MOTO   ] llega y solicita cajon
+[Auto  31 MOTO   ] cruza caseta de ENTRADA
+[Auto  31 MOTO   ] ESTACIONADO en cajon 25 (estancia 406 ms)
+[Auto  32 GENERAL] llega y solicita cajon
+[Auto  32 GENERAL] cruza caseta de ENTRADA
+[Auto  32 GENERAL] ESTACIONADO en cajon 11 (estancia 408 ms)
+[Auto  26 MOTO   ] cruza caseta de SALIDA (libera cajon 30)
+[Auto  33 GENERAL] llega y solicita cajon
+[Auto  33 GENERAL] cruza caseta de ENTRADA
+[Auto  33 GENERAL] ESTACIONADO en cajon  7 (estancia 384 ms)
+[Auto  10 GENERAL] cruza caseta de SALIDA (libera cajon  7)
+[Auto  13 MOTO   ] cruza caseta de SALIDA (libera cajon 27)
+[Auto  34 MOTO   ] llega y solicita cajon
+[Auto  34 MOTO   ] cruza caseta de ENTRADA
+[Auto  11 GENERAL] cruza caseta de SALIDA (libera cajon  8)
+[Auto  34 MOTO   ] ESTACIONADO en cajon 26 (estancia 206 ms)
+[Auto  35 PREFER ] llega y solicita cajon
+[Auto  25 MOTO   ] cruza caseta de SALIDA (libera cajon 29)
+[Auto  21 MOTO   ] cruza caseta de SALIDA (libera cajon 28)
+[Auto  36 GENERAL] llega y solicita cajon
+[Auto  35 PREFER ] cruza caseta de ENTRADA
+[Auto  35 PREFER ] ESTACIONADO en cajon 20 (estancia 380 ms)
+[Auto   8 GENERAL] cruza caseta de SALIDA (libera cajon  5)
+[Auto  37 GENERAL] llega y solicita cajon
+[Auto  36 GENERAL] cruza caseta de ENTRADA
+[Auto  36 GENERAL] ESTACIONADO en cajon  5 (estancia 349 ms)
+[Auto  37 GENERAL] cruza caseta de ENTRADA
+[Auto  37 GENERAL] ESTACIONADO en cajon  6 (estancia 124 ms)
+[Auto  22 GENERAL] cruza caseta de SALIDA (libera cajon  6)
+[Auto  38 MOTO   ] llega y solicita cajon
+[Auto  39 GENERAL] llega y solicita cajon
+[Auto  38 MOTO   ] cruza caseta de ENTRADA
+[Auto  39 GENERAL] cruza caseta de ENTRADA
+[Auto  38 MOTO   ] ESTACIONADO en cajon 27 (estancia 363 ms)
+[Auto  39 GENERAL] ESTACIONADO en cajon  8 (estancia 149 ms)
+[Auto  40 PREFER ] llega y solicita cajon
+[Auto  40 PREFER ] cruza caseta de ENTRADA
+[Auto  40 PREFER ] ESTACIONADO en cajon 21 (estancia 471 ms)
+[Auto  41 GENERAL] llega y solicita cajon
+[Auto  41 GENERAL] cruza caseta de ENTRADA
+[Auto  41 GENERAL] ESTACIONADO en cajon  9 (estancia 292 ms)
+[Auto  14 GENERAL] cruza caseta de SALIDA (libera cajon 10)
+[Auto  42 GENERAL] llega y solicita cajon
+[Auto  29 GENERAL] cruza caseta de SALIDA (libera cajon  9)
+[Auto  42 GENERAL] cruza caseta de ENTRADA
+[Auto  42 GENERAL] ESTACIONADO en cajon 10 (estancia 360 ms)
+[Auto  17 GENERAL] cruza caseta de SALIDA (libera cajon  3)
+[Auto  43 GENERAL] llega y solicita cajon
+[Auto  43 GENERAL] cruza caseta de ENTRADA
+[Auto  44 GENERAL] llega y solicita cajon
+[Auto  44 GENERAL] cruza caseta de ENTRADA
+[Auto  43 GENERAL] ESTACIONADO en cajon  3 (estancia 349 ms)
+[Auto  44 GENERAL] ESTACIONADO en cajon 13 (estancia 475 ms)
+[Auto  16 GENERAL] cruza caseta de SALIDA (libera cajon  1)
+[Auto  45 GENERAL] llega y solicita cajon
+[Auto  46 MOTO   ] llega y solicita cajon
+[Auto  45 GENERAL] cruza caseta de ENTRADA
+[Auto  45 GENERAL] ESTACIONADO en cajon  1 (estancia 273 ms)
+[Auto  46 MOTO   ] cruza caseta de ENTRADA
+[Auto  46 MOTO   ] ESTACIONADO en cajon 28 (estancia 192 ms)
+[Auto  47 GENERAL] llega y solicita cajon
+[Auto  47 GENERAL] cruza caseta de ENTRADA
+[Auto  48 PREFER ] llega y solicita cajon
+[Auto  47 GENERAL] ESTACIONADO en cajon  2 (estancia 131 ms)
+[Auto  27 GENERAL] cruza caseta de SALIDA (libera cajon  2)
+[Auto  48 PREFER ] cruza caseta de ENTRADA
+[Auto  48 PREFER ] ESTACIONADO en cajon 22 (estancia 343 ms)
+[Auto  37 GENERAL] cruza caseta de SALIDA (libera cajon  6)
+[Auto  49 MOTO   ] llega y solicita cajon
+[Auto  49 MOTO   ] cruza caseta de ENTRADA
+[Auto  49 MOTO   ] ESTACIONADO en cajon 29 (estancia 407 ms)
+[Auto  28 GENERAL] cruza caseta de SALIDA (libera cajon  4)
+[Auto  18 GENERAL] cruza caseta de SALIDA (libera cajon 12)
+[Auto  30 GENERAL] cruza caseta de SALIDA (libera cajon  0)
+[Auto  34 MOTO   ] cruza caseta de SALIDA (libera cajon 26)
+[Auto  39 GENERAL] cruza caseta de SALIDA (libera cajon  8)
+[Auto  23 GENERAL] cruza caseta de SALIDA (libera cajon 14)
+[Auto  24 GENERAL] cruza caseta de SALIDA (libera cajon 15)
+[Auto  47 GENERAL] cruza caseta de SALIDA (libera cajon  2)
+[Auto  46 MOTO   ] cruza caseta de SALIDA (libera cajon 28)
+[Auto  31 MOTO   ] cruza caseta de SALIDA (libera cajon 25)
+[Auto  32 GENERAL] cruza caseta de SALIDA (libera cajon 11)
+[Auto  33 GENERAL] cruza caseta de SALIDA (libera cajon  7)
+[Auto  41 GENERAL] cruza caseta de SALIDA (libera cajon  9)
+[Auto  36 GENERAL] cruza caseta de SALIDA (libera cajon  5)
+[Auto  35 PREFER ] cruza caseta de SALIDA (libera cajon 20)
+[Auto  45 GENERAL] cruza caseta de SALIDA (libera cajon  1)
+[Auto  38 MOTO   ] cruza caseta de SALIDA (libera cajon 27)
+[Auto  42 GENERAL] cruza caseta de SALIDA (libera cajon 10)
+[Auto  43 GENERAL] cruza caseta de SALIDA (libera cajon  3)
+[Auto  48 PREFER ] cruza caseta de SALIDA (libera cajon 22)
+[Auto  40 PREFER ] cruza caseta de SALIDA (libera cajon 21)
+[Auto  49 MOTO   ] cruza caseta de SALIDA (libera cajon 29)
+[Auto  44 GENERAL] cruza caseta de SALIDA (libera cajon 13)
+
+=== Resumen ===
+Autos atendidos: 50 / 50
+Cajones libres al final: 35 / 35 (OK)

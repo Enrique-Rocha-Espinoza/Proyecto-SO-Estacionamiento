@@ -1,0 +1,22 @@
+=== Experimento de STARVATION ===
+Carga: 200 autos generales + 10 preferenciales
+Capacidad total compartida (naive): 35
+Capacidad reservada preferencial (correcto): 5
+
+--- Corriendo modelo: NAIVE (un solo semaforo, todos compiten) ---
+  Espera promedio GENERAL       : 127839 us
+  Espera promedio PREFERENCIAL  : 253109 us
+  Espera maxima  PREFERENCIAL  : 287664 us
+
+--- Corriendo modelo: CORRECTO (preferenciales con su propio semaforo) ---
+  Espera promedio GENERAL       : 160015 us
+  Espera promedio PREFERENCIAL  : 25631 us
+  Espera maxima  PREFERENCIAL  : 72769 us
+
+=== Comparativa ===
+Espera promedio PREFERENCIAL  -- naive   : 253109 us
+Espera promedio PREFERENCIAL  -- correcto: 25631 us
+Factor de mejora: 9.88x
+
+>>> La separacion por categoria evita que los preferenciales
+    sean retrasados por la saturacion de generales.

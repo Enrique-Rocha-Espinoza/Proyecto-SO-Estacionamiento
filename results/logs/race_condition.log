@@ -1,0 +1,36 @@
+=== Simulador BUGGY (sin mutex en el mapa) ===
+Se espera observar RACE CONDITION: dos autos en el mismo cajon.
+
+
+=== Reporte de colisiones (race condition) ===
+Cajon  0 ocupado simultaneamente por autos: 16 27 54
+Cajon  1 ocupado simultaneamente por autos: 4 37 71
+Cajon  2 ocupado simultaneamente por autos: 5 2 57 73
+Cajon  3 ocupado simultaneamente por autos: 6 30
+Cajon  4 ocupado simultaneamente por autos: 10 48 72
+Cajon  5 ocupado simultaneamente por autos: 12 55
+Cajon  6 ocupado simultaneamente por autos: 14 44
+Cajon  7 ocupado simultaneamente por autos: 15 45
+Cajon  8 ocupado simultaneamente por autos: 19 35 38
+Cajon  9 ocupado simultaneamente por autos: 21 58
+Cajon 10 ocupado simultaneamente por autos: 23 52
+Cajon 11 ocupado simultaneamente por autos: 24 47
+Cajon 12 ocupado simultaneamente por autos: 25 41 65 64
+Cajon 13 ocupado simultaneamente por autos: 18 56
+Cajon 14 ocupado simultaneamente por autos: 28 66
+Cajon 15 ocupado simultaneamente por autos: 31 68
+Cajon 16 ocupado simultaneamente por autos: 32 69
+Cajon 17 ocupado simultaneamente por autos: 17 67
+Cajon 20 ocupado simultaneamente por autos: 1 33 50 78
+Cajon 21 ocupado simultaneamente por autos: 3 40 46 74
+Cajon 22 ocupado simultaneamente por autos: 11 26 34 76
+Cajon 23 ocupado simultaneamente por autos: 20 29 70
+Cajon 24 ocupado simultaneamente por autos: 22 39 60 77
+Cajon 25 ocupado simultaneamente por autos: 0 75
+Cajon 26 ocupado simultaneamente por autos: 7 43
+Cajon 27 ocupado simultaneamente por autos: 8 63
+Cajon 28 ocupado simultaneamente por autos: 9 62
+Cajon 30 ocupado simultaneamente por autos: 36 79
+
+Total de cajones con colision: 28 / 35
+>>> RACE CONDITION CONFIRMADA: la version sin mutex falla.
